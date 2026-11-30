@@ -2,8 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import logo from "../../assets/logo.png";
 // import frontLogo from "../../assets/frontlogo.png"; // Palauta alkuperäisen kortin kanssa.
-import { Suspense } from "react";
-import BlackWeekHeroPrices from "./BlackWeekHeroPrices";
+import FreeCourseScrollButton from "@/components/FreeCourseScrollButton";
+import { freeCourseWebinar } from "@/data/freeCourseMaterials";
 import Etusivulogo from "../../assets/Etusivulogo.png";
 import HeroPrimaryAction from "./HeroPrimaryAction";
 import HomeHeroPanel from "./HomeHeroPanel";
@@ -98,34 +98,47 @@ export default function HomeHero() {
     </div>
 
     <HomeHeroPanel>
-    <aside aria-labelledby="black-week-title" className="relative mx-auto w-full max-w-xl overflow-hidden rounded-[2rem] border border-[#d9a944]/50 bg-[#0c0d11] text-white shadow-2xl shadow-amber-950/20">
-      <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#d9a944]/15 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-[#3f51e7]/15 blur-3xl" />
-      <div className="relative p-5 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.18em]">
-          <span className="inline-flex items-center gap-2.5 font-serif text-lg font-bold normal-case tracking-normal text-[#f5cf78]">
+    <aside aria-labelledby="webinar-title" className="relative mx-auto w-full max-w-xl overflow-hidden rounded-[2rem] border border-indigo-200 bg-white shadow-2xl shadow-indigo-950/10">
+      <div className="bg-gradient-to-br from-[#173aa5] via-[#3159d9] to-[#3f51e7] p-6 text-white sm:p-8">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <span className="inline-flex items-center gap-2.5 font-serif text-lg font-bold">
             <Image src={logo} alt="" width={36} height={36} className="h-9 w-9 rounded-full bg-white p-0.5" />
             ValintaGuru
           </span>
-          <span className="rounded-full border border-[#d9a944]/35 px-3 py-1.5 text-[#f5cf78]">23.–29.11.</span>
+          <span className="rounded-full border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.12em]">Maksuton tallenne</span>
         </div>
-        <h2 id="black-week-title" className="mt-5 text-[clamp(2.5rem,6vw,4rem)] font-black uppercase leading-[0.9] tracking-[-0.055em]">
-          Black <span className="block text-[#f5cf78]">Week.</span>
+        <p className="mt-7 text-xs font-bold uppercase tracking-[0.16em] text-indigo-100">
+          Webinaari <time dateTime={freeCourseWebinar.dateTime}>{freeCourseWebinar.date}</time>
+        </p>
+        <h2 id="webinar-title" className="mt-3 font-serif text-3xl font-semibold leading-tight sm:text-4xl">
+          Yhdessä kohti valintakoetta
         </h2>
-        <div className="mt-4 flex flex-wrap items-end justify-between gap-3">
-          <p className="max-w-40 text-base font-medium leading-6 text-white/80">Valmistaudu unelmiesi opiskelupaikkaan.</p>
-          <p className="text-5xl font-black leading-none tracking-tighter text-[#f5cf78] sm:text-6xl">−40<span className="ml-1 text-3xl">%</span></p>
-        </div>
-        <div className="mt-4 border-t border-white/15 pt-3">
-          <Suspense fallback={<p className="py-6 text-sm text-white/70">Ladataan kurssitarjouksia…</p>}>
-            <BlackWeekHeroPrices />
-          </Suspense>
-        </div>
-        <p className="mt-3 text-center text-sm text-white/80">Kaikki kurssit −40 % koodilla <strong className="font-black tracking-wider text-[#f5cf78]">BLACKWEEK</strong></p>
-        <Link href="/kauppa" className="mt-3 flex w-full items-center justify-center gap-3 rounded-full bg-gradient-to-r from-[#f5d78d] to-[#e9b950] px-5 py-3 text-sm font-bold text-[#211808] transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f5cf78]">
-          Hyödynnä Black Week -etu <span aria-hidden="true">→</span>
+        <p className="mt-4 text-base leading-7 text-indigo-50">
+          Katso webinaaritallenne omaan tahtiisi ilmaiskurssilla.
+        </p>
+      </div>
+      <div className="p-6 sm:p-8">
+        <h3 className="text-lg font-bold text-slate-950">Näin pääset katsomaan</h3>
+        <ol className="mt-5 space-y-4 text-sm leading-6 text-slate-600">
+          <li className="flex items-start gap-3">
+            <span aria-hidden="true" className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-indigo-50 font-bold text-[#3f51e7]">1</span>
+            <span><strong className="font-bold text-slate-900">Ilmoittaudu ilmaiskurssille</strong> alla olevalla lomakkeella.</span>
+          </li>
+          <li className="flex items-start gap-3">
+            <span aria-hidden="true" className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-indigo-50 font-bold text-[#3f51e7]">2</span>
+            <span><strong className="font-bold text-slate-900">Luo tunnus sähköpostikutsun kautta</strong> ja kirjaudu kurssialustalle.</span>
+          </li>
+          <li className="flex items-start gap-3">
+            <span aria-hidden="true" className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-indigo-50 font-bold text-[#3f51e7]">3</span>
+            <span><strong className="font-bold text-slate-900">Avaa ilmaiskurssin etusivu.</strong> Tallenne löytyy kohdasta Webinaaritallenne.</span>
+          </li>
+        </ol>
+        <FreeCourseScrollButton className="mt-6 flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#3f51e7] px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-[#3142d6] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3f51e7]">
+          Ilmoittaudu ilmaiskurssille <span aria-hidden="true">→</span>
+        </FreeCourseScrollButton>
+        <Link href="/kirjaudu?next=%2Fkurssi%2Filmais-kurssi%23webinaari" className="mt-3 flex min-h-11 items-center justify-center text-center text-sm font-bold text-[#3142d6] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3f51e7]">
+          Onko sinulla jo tunnus? Kirjaudu katsomaan →
         </Link>
-        <p className="mt-2 text-center text-xs leading-5 text-white/60">Syötä alennuskoodi kassalla. Voimassa 23.–29.11.</p>
       </div>
     </aside>
     </HomeHeroPanel>
