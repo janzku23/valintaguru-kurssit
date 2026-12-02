@@ -14,7 +14,7 @@ export const valintakoeGExercise2Base = {
   difficulty: "easy",
   articleId: "julkinen-keskustelu-ylesta-kaipaa-analyyttista-tarkkuutta-ja-sivistysnakokulmaa",
   articleTitle: "Julkinen keskustelu Ylestä kaipaa analyyttistä tarkkuutta ja sivistysnäkökulmaa",
-  articleUrl: "https://journal.fi/mediaviestinta/article/view/162494/105986",
+  articleUrl: "https://journal.fi/mediaviestinta/article/view/162747",
   questions: [
     {
       id: "g-h2-q1",

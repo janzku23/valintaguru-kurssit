@@ -16,7 +16,7 @@ export const valintakoeGExercise3Base = {
   "difficulty": "easy",
   "articleId": "disinformaation-kultakausi-koittaa-saastuneessa-informaatioymparistossa",
   "articleTitle": "Disinformaation kultakausi koittaa saastuneessa informaatioympäristössä",
-  "articleUrl": "https://journal.fi/prologi/article/view/157134/102515",
+  "articleUrl": "https://journal.fi/mediaviestinta/article/view/160075",
   "questions": [
     {
       "id": "g-h3-q1",

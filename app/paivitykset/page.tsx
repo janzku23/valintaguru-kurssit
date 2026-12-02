@@ -112,6 +112,14 @@ const entries: SiteUpdate[] = [
          
     ],
   },
+                 {
+    date: "2026-11-28",
+    title: "Sivuston päivityshistoria",
+    changes: [
+      "Valintakoe G -kurssin harjoituksien 2 ja 3 linkit korjattu oikeaksi. Näihin oli eksynyt 1 ja 4 tehtävän linkit. Pahoittelut tästä !",
+         
+    ],
+  },
 ];
 
 const siteUpdates = [...entries].sort((a, b) =>
