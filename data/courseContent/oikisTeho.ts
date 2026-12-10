@@ -9,7 +9,6 @@ export const oikisTehoContent = {
   // Oikis Tehon oma teoria. Muutokset tässä eivät muuta Oikis- tai Tiivis-kurssia.
   // Etäopetus perii tämän teoria-aineiston oikisTehoEtaopetus.ts-tiedoston kautta.
   theorySections: [
-    // Tällä hetkellä ainoa käytössä oleva Oikis Tehon teoria.
     {
       id: "oikis-teho-canva-teoria",
       title: "Kysymysmuodot",
@@ -22,14 +21,20 @@ export const oikisTehoContent = {
       },
     },
 
-    // Tyhjät paikat tuleville teorioille. disabled estää avaamisen.
     // ID:t säilytetty, jotta kurssin mahdollinen edistymistieto ei sekoitu.
     {
       id: "oikis-teho-johdanto",
-      title: "Teoriaosio 1 – tulossa",
-      content: "",
-      disabled: true,
+      title: "Vastaustekniikat",
+      content: "Tekijä: Iina Lindholm",
+      embed: {
+        type: "canva",
+        title: "Vastaustekniikat",
+        url: "https://www.canva.com/design/DAHVpP6NPpM/xucg_5qUvawbneCFlbzPIg/view?embed",
+        paddingTop: "56.25%",
+      },
     },
+
+    // Tyhjät paikat tuleville teorioille. disabled estää avaamisen.
     {
       id: "oikis-teho-sopimusoikeus",
       title: "Teoriaosio 2 – tulossa",

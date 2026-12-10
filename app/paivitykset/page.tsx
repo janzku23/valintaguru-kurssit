@@ -120,6 +120,13 @@ const entries: SiteUpdate[] = [
          
     ],
   },
+                   {
+    date: "2026-11-28",
+    title: "Sivuston päivityshistoria",
+    changes: [
+"Oikis Teho -kurssin teoriaa on lisätty"         
+    ],
+  },
 ];
 
 const siteUpdates = [...entries].sort((a, b) =>
